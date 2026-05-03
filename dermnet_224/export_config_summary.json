@@ -1,0 +1,13 @@
+{
+  "target_size": [
+    224,
+    224
+  ],
+  "keep_aspect_ratio_with_padding": false,
+  "overwrite_existing": false,
+  "save_format": "original",
+  "num_train_rows": 13223,
+  "num_val_rows": 2334,
+  "num_test_rows": 4002,
+  "export_root": "/home/work/Introduction_AI_Programming/dermnet_224"
+}

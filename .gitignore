@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+_smoke_outputs/
+outputs_dermnet_224/
+outputs_dermnet_improve/
+*.pt
+.idea/
